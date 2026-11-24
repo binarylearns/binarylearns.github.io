@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050907">
+<meta name="description" content="Ishwor Adhikari — developer, Linux enthusiast, and builder of Android apps, games, and software projects.">
+<title>ishwor@linuX</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{terminal:'#050907',panel:'#0a120e',green:'#6dff9b',dim:'#83a18e',edge:'#1b3928'},fontFamily:{mono:['JetBrains Mono','monospace'],sans:['Inter','sans-serif']},boxShadow:{neon:'0 0 35px rgba(109,255,155,.13)'}}}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{background:#050907;color:#d9f3e1;font-family:'JetBrains Mono',monospace}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.10;background:repeating-linear-gradient(0deg,transparent 0px,transparent 3px,rgba(109,255,155,.09) 4px)}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:49;background:radial-gradient(ellipse at center,transparent 35%,rgba(0,0,0,.45) 100%)}
+::selection{background:#6dff9b;color:#041008}.sans{font-family:Inter,sans-serif}.mono{font-family:'JetBrains Mono',monospace}
+.gridbg{background-image:linear-gradient(rgba(109,255,155,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(109,255,155,.045) 1px,transparent 1px);background-size:32px 32px}
+.glow{ text-shadow:0 0 18px rgba(109,255,155,.45)}.cursor{display:inline-block;width:9px;height:1.1em;background:#6dff9b;vertical-align:-.18em;animation:blink 1s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}.reveal{opacity:0;transform:translateY(15px);transition:.6s ease}.reveal.visible{opacity:1;transform:none}
+.card{background:linear-gradient(145deg,rgba(10,24,16,.96),rgba(5,12,8,.96));border:1px solid #1b3928;transition:.25s}.card:hover{border-color:#6dff9b;box-shadow:0 0 28px rgba(109,255,155,.08);transform:translateY(-4px)}
+a{transition:color .2s,border-color .2s}.tag{border:1px solid #244a33;color:#8fb99b}
+
+/* Refinements: readable type, touch-friendly controls, and small-screen fit */
+body { font-size: 16px; line-height: 1.7; }
+p { overflow-wrap: anywhere; }
+img { max-width: 100%; }
+button, a { -webkit-tap-highlight-color: transparent; }
+#projectGrid article { min-width: 0; }
+#projectGrid article h3 { line-height: 1.35; overflow-wrap: anywhere; }
+#projectGrid article a { border-radius: 3px; }
+@media (max-width: 640px) {
+  nav { gap: 12px; }
+  main section { scroll-margin-top: 76px; }
+  .gridbg .mx-auto { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+  #projectGrid { grid-template-columns: minmax(0, 1fr); }
+  #filters { width: 100%; }
+  #filters button { flex: 1 1 auto; }
+  #projectGrid article { padding: 1.15rem; }
+  #projectGrid article a { min-height: 52px; font-size: 13px; }
+  #contact a[href^="mailto:"] { max-width: 100%; overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+
+</style>
+</head>
+<body class="overflow-x-hidden">
+<header class="sticky top-0 z-40 border-b border-edge bg-terminal/95 backdrop-blur">
+ <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
+  <a href="#home" class="text-base font-bold tracking-tight text-green glow">Binary@linux</a>
+  <div class="hidden gap-7 text-base text-dim md:flex"><a href="#about" class="hover:text-green">about</a><a href="#projects" class="hover:text-green">projects</a><a href="#stack" class="hover:text-green">environment</a><a href="#contact" class="hover:text-green">contact</a></div>
+  <a href="https://github.com/binarylearns" target="_blank" rel="noreferrer" class="hidden border border-green/50 px-4 py-2 text-base text-green hover:bg-green hover:text-terminal sm:block">[ github ↗ ]</a>
+  <button id="menuBtn" class="border border-edge px-3 py-2 text-green md:hidden" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="menu">☰</button>
+ </nav>
+ <div id="menu" class="hidden border-t border-edge px-5 py-4 text-base text-dim md:hidden"><div class="flex flex-col gap-4"><a href="#about">about</a><a href="#projects">projects</a><a href="#stack">environment</a><a href="#contact">contact</a></div></div>
+</header>
+<main id="home">
+<section class="relative gridbg border-b border-edge">
+ <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 md:py-28 lg:grid-cols-[1.15fr_.85fr]">
+  <div class="reveal">
+   <div class="mb-7 text-base tracking-widest text-green">[ SYSTEM ONLINE ] <span class="text-dim">/ NEPAL</span></div>
+   <div class="mb-5 inline-block border border-edge bg-panel px-3 py-2 text-base text-dim">guest@ishwor.linux:~$ whoami</div>
+   <h1 class="sans text-5xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-6xl lg:text-7xl">Ishwor<br><span class="text-green glow">Adhikari</span><span class="text-green">.</span></h1>
+   <p class="mt-5 text-base text-dim">Programmer <span class="text-green">·</span> Developer <span class="text-green">·</span> Curious Mind</p>
+   <div class="mt-8 max-w-xl border-l-2 border-green/70 pl-5 text-base leading-7 text-[#a9c3b1]">I turn ideas into applications, games, and useful software. I learn by building, breaking things, figuring them out, and sharing what I discover.<span class="cursor ml-1"></span></div>
+   <div class="mt-9 flex flex-wrap gap-3"><a href="#projects" class="bg-green px-5 py-3 text-base font-bold text-terminal hover:bg-white">./explore_projects.sh ↘</a><a href="#contact" class="border border-edge px-5 py-3 text-base text-green hover:border-green">./connect.sh</a></div>
+   <div class="mt-12 flex flex-wrap gap-x-7 gap-y-3 text-base text-dim"><span><b class="text-green">[01]</b> Android</span><span><b class="text-green">[02]</b> Games</span><span><b class="text-green">[03]</b> Web experiments</span></div>
+  </div>
+  <div class="reveal mx-auto w-full max-w-sm">
+   <div class="overflow-hidden border border-edge bg-panel shadow-neon">
+    <div class="flex items-center gap-2 border-b border-edge px-4 py-3 text-base text-dim"><span class="h-2 w-2 rounded-full bg-green"></span><span class="h-2 w-2 rounded-full bg-yellow-500"></span><span class="h-2 w-2 rounded-full bg-red-500"></span><span class="ml-2">~/profile/ishwor.jpg</span></div>
+    <img src="assets/ishwor-profile.jpg" alt="Portrait of Ishwor Adhikari" class="h-[390px] w-full object-cover object-top grayscale-[18%]">
+    <div class="border-t border-edge p-4 text-base"><div class="text-green">$ cat status.txt</div><div class="mt-2 text-dim">Currently running: <span class="text-white">Fedora Linux</span></div><div class="mt-1 text-dim">Mode: <span class="text-green">building & learning</span></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="about" class="mx-auto grid max-w-7xl gap-10 px-5 py-20 lg:grid-cols-[.7fr_1.3fr]">
+ <div class="reveal"><div class="text-sm text-green">01 // ABOUT_ME</div><h2 class="sans mt-4 text-4xl font-extrabold text-white">A curious mind<br><span class="text-green">at the keyboard.</span></h2></div>
+ <div class="reveal text-base leading-8 text-dim"><p class="text-[#c4ddcc]">I'm Ishwor Adhikari, a developer who enjoys exploring technology by making things that work. My projects span Android learning apps, mobile games, and web-based experiments.</p><p class="mt-5">My current workstation runs Fedora Linux, a community-driven distribution in the Red Hat ecosystem. Before moving to Fedora, I used Debian-based systems including Kali Linux and explored Linux administration and penetration-testing tools. I'm interested in open-source software, practical problem-solving, and learning through hands-on projects.</p>
+ <div class="mt-7 grid gap-3 sm:grid-cols-3"><div class="border border-edge bg-panel p-4"><div class="text-green">01.</div><b class="mt-2 block text-white">Build</b><span class="mt-1 block text-base">Ideas into working software.</span></div><div class="border border-edge bg-panel p-4"><div class="text-green">02.</div><b class="mt-2 block text-white">Explore</b><span class="mt-1 block text-base">Understand how systems work.</span></div><div class="border border-edge bg-panel p-4"><div class="text-green">03.</div><b class="mt-2 block text-white">Share</b><span class="mt-1 block text-base">Notes from the process.</span></div></div></div>
+</section>
+<section id="projects" class="border-y border-edge bg-[#07100b] py-20">
+ <div class="mx-auto max-w-7xl px-5">
+  <div class="reveal flex flex-col justify-between gap-6 sm:flex-row sm:items-end"><div><div class="text-sm text-green">02 // PROJECT_DIRECTORY</div><h2 class="sans mt-4 text-4xl font-extrabold text-white">Selected <span class="text-green">builds.</span></h2><p class="mt-3 text-base text-dim">A few things I've made, contributed to, or am working on.</p></div>
+  <div id="filters" class="flex flex-wrap gap-2"><button data-filter="all" class="filter border border-green bg-green px-3 py-2 text-base font-bold text-terminal">all</button><button data-filter="android" class="filter border border-edge px-3 py-2 text-base text-dim">android</button><button data-filter="game" class="filter border border-edge px-3 py-2 text-base text-dim">games</button><button data-filter="web" class="filter border border-edge px-3 py-2 text-base text-dim">web</button></div></div>
+  <div id="projectGrid" class="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+   <article data-kind="web" class="card reveal p-5"><div class="flex justify-between text-base text-green"><span>PROJECT_001</span><span>[ IN PROGRESS ]</span></div><div class="my-7 flex h-32 items-center justify-center border border-edge bg-[#07190e] text-center"><div><div class="text-3xl font-bold text-green glow">NEXORA</div><div class="mt-2 text-[11px] text-dim">LEARN / EXPLORE / CREATE</div></div></div><h3 class="sans text-lg font-bold text-white">New-age Exploration & Open Research Academy</h3><p class="mt-3 min-h-[72px] text-base leading-6 text-dim">An experimental learning platform concept focused on practical computer education, interactive exercises, and accessible learning experiences.</p><div class="mt-4 flex gap-2 text-[11px]"><span class="tag px-2 py-1">Django</span><span class="tag px-2 py-1">Python</span></div><a class="mt-6 flex min-h-12 w-full items-center justify-center rounded-sm border border-green/70 bg-green/10 px-4 py-3 text-center text-sm font-bold tracking-wide text-green hover:bg-green hover:text-terminal" href="https://github.com/binarylearns/New-age-Exploration-Open-Research-Academy" target="_blank" rel="noreferrer">[ VIEW SOURCE CODE ↗ ]</a></article>
+   <article data-kind="android" class="card reveal p-5"><div class="text-base text-green">APP_002 / ANDROID</div><div class="my-7 flex h-32 items-center justify-center border border-edge bg-[#071a17] text-5xl font-bold text-green">C<span class="text-white">/</span></div><h3 class="sans text-lg font-bold text-white">Learn Basic C for Beginners</h3><p class="mt-3 min-h-[72px] text-base leading-6 text-dim">An Android learning app designed to introduce the fundamentals of the C programming language.</p><div class="mt-4 flex gap-2 text-[11px]"><span class="tag px-2 py-1">Android</span><span class="tag px-2 py-1">Education</span></div><a class="mt-6 flex min-h-12 w-full items-center justify-center rounded-sm border border-green/70 bg-green/10 px-4 py-3 text-center text-sm font-bold tracking-wide text-green hover:bg-green hover:text-terminal" href="https://apkpure.com/learn-basic-c-for-beginners/com.xstudioo.basicc" target="_blank" rel="noreferrer">[ VIEW / DOWNLOAD APP ↗ ]</a></article>
+   <article data-kind="android" class="card reveal p-5"><div class="text-base text-green">APP_003 / ANDROID</div><div class="my-7 flex h-32 items-center justify-center border border-edge bg-[#101a22] text-5xl font-bold text-green">C<span class="text-white">++</span></div><h3 class="sans text-lg font-bold text-white">Learn C++</h3><p class="mt-3 min-h-[72px] text-base leading-6 text-dim">An Android learning app focused on introducing the fundamentals of C++ programming.</p><div class="mt-4 flex gap-2 text-[11px]"><span class="tag px-2 py-1">Android</span><span class="tag px-2 py-1">C++</span><span class="tag px-2 py-1">Education</span></div><a class="mt-6 flex min-h-12 w-full items-center justify-center rounded-sm border border-green/70 bg-green/10 px-4 py-3 text-center text-sm font-bold tracking-wide text-green hover:bg-green hover:text-terminal" href="https://apkpure.com/learn-basic-c/com.xstudioo.learncplusplus" target="_blank" rel="noreferrer">[ VIEW / DOWNLOAD APP ↗ ]</a></article>
+   <article data-kind="game" class="card reveal p-5"><div class="text-base text-green">GAME_005 / ANDROID</div><div class="my-7 flex h-32 items-center justify-center border border-edge bg-[#1b160d] text-4xl font-extrabold italic text-green">NEPALI_NINJA</div><h3 class="sans text-lg font-bold text-white">NepaliNinja: The Beginning</h3><p class="mt-3 min-h-[72px] text-base leading-6 text-dim">An Android game project with a distinctly Nepali-inspired title and identity.</p><div class="mt-4 flex gap-2 text-[11px]"><span class="tag px-2 py-1">Android</span><span class="tag px-2 py-1">Game</span></div><a class="mt-6 flex min-h-12 w-full items-center justify-center rounded-sm border border-green/70 bg-green/10 px-4 py-3 text-center text-sm font-bold tracking-wide text-green hover:bg-green hover:text-terminal" href="https://apkpure.com/nepalinininja-the-beginning/com.xstudioo.NepaliNinja" target="_blank" rel="noreferrer">[ VIEW / DOWNLOAD GAME ↗ ]</a></article>
+   <article data-kind="game" class="card reveal p-5"><div class="text-base text-green">GAME_004 / ANDROID</div><div class="my-7 flex h-32 items-center justify-center border border-edge bg-[#151020] text-3xl font-extrabold text-green">NEEDLE_FEVER</div><h3 class="sans text-lg font-bold text-white">Needle Fever</h3><p class="mt-3 min-h-[72px] text-base leading-6 text-dim">A mobile game project included in my published Android work.</p><div class="mt-4 flex gap-2 text-[11px]"><span class="tag px-2 py-1">Android</span><span class="tag px-2 py-1">Game</span></div><a class="mt-6 flex min-h-12 w-full items-center justify-center rounded-sm border border-green/70 bg-green/10 px-4 py-3 text-center text-sm font-bold tracking-wide text-green hover:bg-green hover:text-terminal" href="https://apkpure.com/needle-fever/com.xStudioo.NeedleFever" target="_blank" rel="noreferrer">[ VIEW / DOWNLOAD GAME ↗ ]</a></article>
+   <article data-kind="android" class="card reveal p-5"><div class="text-base text-green">APP_006 / ANDROID</div><div class="my-7 flex h-32 items-center justify-center border border-edge bg-[#121b0c] text-4xl font-extrabold text-green">ACE.</div><h3 class="sans text-lg font-bold text-white">ACE Readymade</h3><p class="mt-3 min-h-[72px] text-base leading-6 text-dim">An Android application project I worked on, included in my project portfolio.</p><div class="mt-4 flex gap-2 text-[11px]"><span class="tag px-2 py-1">Android</span><span class="tag px-2 py-1">Application</span></div><a class="mt-6 flex min-h-12 w-full items-center justify-center rounded-sm border border-green/70 bg-green/10 px-4 py-3 text-center text-sm font-bold tracking-wide text-green hover:bg-green hover:text-terminal" href="https://apkpure.com/ace-readymade/com.xstudioo.acereadymade" target="_blank" rel="noreferrer">[ VIEW PROJECT ↗ ]</a></article>
+   <article data-kind="game" class="card reveal p-5"><div class="text-base text-green">GAME_007 / ANDROID</div><div class="my-7 flex h-32 items-center justify-center border border-edge bg-[#0d1820] text-5xl font-extrabold text-green">R³</div><h3 class="sans text-lg font-bold text-white">RCube</h3><p class="mt-3 min-h-[72px] text-base leading-6 text-dim">A compact Android game project in my collection of published work.</p><div class="mt-4 flex gap-2 text-[11px]"><span class="tag px-2 py-1">Android</span><span class="tag px-2 py-1">Game</span></div><a class="mt-6 flex min-h-12 w-full items-center justify-center rounded-sm border border-green/70 bg-green/10 px-4 py-3 text-center text-sm font-bold tracking-wide text-green hover:bg-green hover:text-terminal" href="https://apkpure.com/rcube/com.xStudioo.Rcube" target="_blank" rel="noreferrer">[ VIEW / DOWNLOAD GAME ↗ ]</a></article>
+  </div>
+  <div class="mt-9 text-center"><a href="https://github.com/binarylearns" target="_blank" rel="noreferrer" class="inline-block border border-edge px-5 py-3 text-base text-green hover:border-green">[ browse_all_repositories ↗ ]</a></div>
+ </div>
+</section>
+<section id="stack" class="mx-auto grid max-w-7xl gap-10 px-5 py-20 lg:grid-cols-2">
+ <div class="reveal"><div class="text-sm text-green">03 // ENVIRONMENT</div><h2 class="sans mt-4 text-4xl font-extrabold text-white">My current<br><span class="text-green">workspace.</span></h2><p class="mt-5 text-base leading-7 text-dim">The tools and environments I explore are part of the journey. This list will evolve as I build and learn.</p></div>
+ <div class="reveal border border-edge bg-panel p-5 text-base leading-7"><div class="mb-4 flex items-center justify-between border-b border-edge pb-3 text-dim"><span>guest@ishwor:~</span><span>bash</span></div><div><span class="text-green">$</span> cat /etc/os-release</div><div class="text-dim">NAME="Fedora Linux"</div><div class="text-dim">VARIANT="Community distribution"</div><div class="mt-3"><span class="text-green">$</span> echo $INTERESTS</div><div class="text-white">Android · Python · Web · Linux · Game development</div><div class="mt-3"><span class="text-green">$</span> git status</div><div class="text-green">On branch: learning-and-building</div><div class="mt-3"><span class="text-green">$</span> <span class="cursor"></span></div></div>
+</section>
+<section class="border-y border-edge bg-[#07100b] py-20"><div class="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-2"><div class="reveal"><div class="text-sm text-green">04 // NEXT_MILESTONES</div><h2 class="sans mt-4 text-4xl font-extrabold text-white">Not finished.<br><span class="text-green">Just getting started.</span></h2><p class="mt-5 text-base leading-7 text-dim">This portfolio is a living logbook. I'll keep adding projects, experiments, and write-ups as they happen.</p></div><div class="reveal space-y-3">
+<div class="border border-green/60 bg-terminal p-5 shadow-neon"><div class="text-sm text-green">[ PRIORITY_01 ]</div><b class="sans mt-2 block text-lg text-white">Finish the Nexora project</b><p class="mt-2 text-base leading-7 text-dim">Bring the New-age Exploration & Open Research Academy from its current development stage to a finished, presentable learning platform.</p></div>
+<div class="border border-edge bg-terminal p-5"><div class="text-sm text-green">[ EXPLORATION_02 ]</div><b class="sans mt-2 block text-lg text-white">Focus on kernel development</b><p class="mt-2 text-base leading-7 text-dim">Go deeper into low-level systems, operating-system internals, and the foundations of Linux kernel development.</p></div>
+<div class="border border-edge bg-terminal p-5"><div class="text-sm text-green">[ BUILD_GOAL_03 ]</div><b class="sans mt-2 block text-lg text-white">Create Nepal-focused multiplayer games</b><p class="mt-2 text-base leading-7 text-dim">Explore multiplayer experiences inspired by Nepal, its places, culture, and players.</p></div>
+</div></div></div></section>
+<section id="contact" class="mx-auto max-w-5xl px-5 py-24 text-center"><div class="text-sm text-green">05 // ESTABLISH_CONNECTION</div><h2 class="sans mt-5 text-5xl font-extrabold text-white sm:text-6xl">Let's build<br><span class="text-green glow">something.</span></h2><p class="mx-auto mt-5 max-w-xl text-base leading-7 text-dim">Have a project idea, want to collaborate, or just want to talk tech? My inbox is open.</p><a href="mailto:adhikariishwor013@gmail.com" class="mt-8 inline-block bg-green px-6 py-4 text-base font-bold text-terminal hover:bg-white">mail -s "Hello Ishwor" ↗</a><div class="mt-10 flex flex-wrap justify-center gap-6 text-base text-dim"><a class="hover:text-green" href="https://github.com/binarylearns" target="_blank" rel="noreferrer">GitHub ↗</a><a class="hover:text-green" href="https://www.linkedin.com/in/ishwor-adhikari-348ba610b/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="hover:text-green" href="https://www.youtube.com/@binarylearns" target="_blank" rel="noreferrer">YouTube ↗</a><a class="hover:text-green" href="https://www.facebook.com/727ishwor/" target="_blank" rel="noreferrer">Facebook ↗</a></div></section>
+</main>
+<footer class="border-t border-edge px-5 py-6 text-center text-base text-dim"><span>© <span id="year"></span> Ishwor Adhikari</span><span class="mx-3 text-green">|</span><span>built with curiosity & black tea, less sugar</span><div class="mt-2 text-green">exit 0;</div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+menuBtn.addEventListener('click',()=>{const open=menu.classList.toggle('hidden')===false;menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'✕':'☰'});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.add('hidden');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰'}));
+const filters=document.querySelectorAll('.filter'),cards=document.querySelectorAll('#projectGrid article');
+filters.forEach(btn=>btn.addEventListener('click',()=>{filters.forEach(b=>{b.classList.remove('bg-green','text-terminal','border-green');b.classList.add('border-edge','text-dim')});btn.classList.add('bg-green','text-terminal','border-green');btn.classList.remove('border-edge','text-dim');cards.forEach(c=>c.classList.toggle('hidden',btn.dataset.filter!=='all'&&c.dataset.kind!==btn.dataset.filter))}));
+document.getElementById('year').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body></html>
