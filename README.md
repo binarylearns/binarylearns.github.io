@@ -1,4 +1,4 @@
-# Ishwor Adhikari — Terminal / Hacker Portfolio
+# Ishwor Adhikari — Personal Portfolio Website
 
 Updated static portfolio using HTML, Tailwind CSS (CDN), and vanilla JavaScript.
 
